@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>我的個人網站</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f4f4;
+            color: #333;
+            text-align: center;
+        }
+        header {
+            background-color: #4CAF50;
+            color: white;
+            padding: 20px;
+        }
+        .photo {
+            border-radius: 50%;
+            width: 200px;
+            height: 200px;
+            object-fit: cover;
+        }
+        .content {
+            margin: 20px;
+        }
+        .pdf-list {
+            margin-top: 30px;
+        }
+        .pdf-list a {
+            display: block;
+            margin: 10px;
+            text-decoration: none;
+            color: #4CAF50;
+        }
+        .upload {
+            margin-top: 50px;
+        }
+        .upload input {
+            padding: 10px;
+            background-color: #4CAF50;
+            color: white;
+            border: none;
+            cursor: pointer;
+        }
+        .upload input[type="file"] {
+            padding: 5px;
+            margin-top: 10px;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>歡迎來到我的網站</h1>
+    </header>
+
+    <div class="content">
+        <h2>我的個人照片</h2>
+        <img src="/mnt/data/myphoto.jpg" alt="我的照片" class="photo">
+        <p>這是我的個人照片。</p>
+    </div>
+
+    <div class="pdf-list">
+        <h2>我的作品</h2>
+        <a href="path/to/your_pdf1.pdf" target="_blank">作品1 - PDF檔案</a>
+        <a href="path/to/your_pdf2.pdf" target="_blank">作品2 - PDF檔案</a>
+        <a href="path/to/your_pdf3.pdf" target="_blank">作品3 - PDF檔案</a>
+    </div>
+
+    <div class="upload">
+        <h2>上傳圖片</h2>
+        <form action="upload_image.php" method="POST" enctype="multipart/form-data">
+            <input type="file" name="fileToUpload" id="fileToUpload" accept="image/*">
+            <input type="submit" value="上傳圖片" name="submit">
+        </form>
+    </div>
+</body>
+</html>
