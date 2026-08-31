@@ -3,77 +3,185 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>我的個人網站</title>
+    <title>個人介紹｜設計風</title>
+
     <style>
         body {
-            font-family: Arial, sans-serif;
-            background-color: #f4f4f4;
-            color: #333;
-            text-align: center;
+            font-family: "Segoe UI", Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background: #0d0f1b;
+            color: #e4e6eb;
+            overflow-x: hidden;
+            background-image:
+                linear-gradient(rgba(255,255,255,0.05) 1px, transparent 1px),
+                linear-gradient(90deg, rgba(255,255,255,0.05) 1px, transparent 1px),
+                radial-gradient(circle at 20% 30%, rgba(0,140,255,0.15), transparent 70%),
+                radial-gradient(circle at 80% 70%, rgba(255,0,140,0.12), transparent 60%);
+            background-size: 40px 40px, 40px 40px, 100% 100%, 100% 100%;
         }
-        header {
-            background-color: #4CAF50;
-            color: white;
-            padding: 20px;
+
+        .container {
+            width: 85%;
+            max-width: 1100px;
+            margin: 60px auto;
         }
-        .photo {
+
+        .profile-card {
+            background: rgba(255, 255, 255, 0.07);
+            backdrop-filter: blur(15px);
+            border-radius: 18px;
+            padding: 35px;
+            display: flex;
+            align-items: center;
+            gap: 30px;
+            border: 1px solid rgba(255, 255, 255, 0.15);
+            box-shadow: 0 8px 30px rgba(0,0,0,0.4);
+        }
+
+        .profile-img {
+            width: 160px;
+            height: 160px;
             border-radius: 50%;
-            width: 200px;
-            height: 200px;
             object-fit: cover;
+            border: 3px solid rgba(0,200,255,0.5);
+            box-shadow: 0 0 25px rgba(0,200,255,0.35);
         }
-        .content {
-            margin: 20px;
+
+        .hello-title {
+            font-size: 34px;
+            margin: 0;
+            background: linear-gradient(90deg, #00eaff, #ff56ff);
+            -webkit-background-clip: text;
+            color: transparent;
+            font-weight: 700;
         }
-        .pdf-list {
-            margin-top: 30px;
-        }
-        .pdf-list a {
-            display: block;
-            margin: 10px;
-            text-decoration: none;
-            color: #4CAF50;
-        }
-        .upload {
-            margin-top: 50px;
-        }
-        .upload input {
-            padding: 10px;
-            background-color: #4CAF50;
-            color: white;
-            border: none;
-            cursor: pointer;
-        }
-        .upload input[type="file"] {
-            padding: 5px;
+
+        .description {
+            font-size: 17px;
+            line-height: 1.8;
+            color: #d6d8dd;
             margin-top: 10px;
         }
+
+        .work-section {
+            margin-top: 70px;
+            text-align: center;
+        }
+
+        .work-title {
+            font-size: 30px;
+            margin-bottom: 35px;
+            letter-spacing: 2px;
+            background: linear-gradient(90deg, #00eaff, #ff56ff);
+            -webkit-background-clip: text;
+            color: transparent;
+        }
+
+        .btn {
+            padding: 14px 35px;
+            border-radius: 10px;
+            text-decoration: none;
+            font-size: 18px;
+            font-weight: 600;
+            border: 2px solid #00eaff;
+            color: #00eaff;
+            transition: 0.25s;
+            box-shadow: 0 0 10px rgba(0,234,255,0.4);
+        }
+
+        .btn:hover {
+            background-color: #00eaff;
+            color: #0d0f1b;
+            box-shadow: 0 0 25px rgba(0,234,255,0.9);
+            transform: translateY(-3px);
+        }
+
+        .work-buttons {
+            display: flex;
+            justify-content: center;
+            gap: 25px;
+        }
+
+        .links-section {
+            margin-top: 60px;
+            display: flex;
+            justify-content: space-between;
+            gap: 20px;
+        }
+
+        .link-box {
+            flex: 1;
+            background: rgba(255, 255, 255, 0.06);
+            padding: 20px;
+            border-radius: 14px;
+            text-align: center;
+            border: 1px solid rgba(255,255,255,0.15);
+        }
+
+        iframe {
+            width: 100%;
+            height: 260px;
+            border-radius: 10px;
+        }
+
+        .ext-link {
+            display: block;
+            margin-top: 12px;
+            color: #00eaff;
+            text-decoration: none;
+            font-size: 18px;
+        }
+
     </style>
 </head>
+
 <body>
-    <header>
-        <h1>歡迎來到我的網站</h1>
-    </header>
 
-    <div class="content">
-        <h2>我的個人照片</h2>
-        <img src="/mnt/data/myphoto.jpg" alt="我的照片" class="photo">
-        <p>這是我的個人照片。</p>
+    <div class="container">
+
+        <div class="profile-card">
+            <img src="me.jpg" alt="陳怡潔個人照片" class="profile-img">
+
+            <div>
+                <h1 class="hello-title">Hello~ 我是陳怡潔</h1>
+                <p class="description">
+                    大家好，我是陳怡潔，目前就讀／目標科系為<strong>設計</strong>。
+                    我對視覺設計、創意發想與生活中的美感有興趣，希望透過設計將想法轉化成具有特色且實用的作品。
+                    未來希望持續累積設計相關能力，探索平面、數位與跨領域設計，並在創作過程中不斷學習與成長。
+                </p>
+            </div>
+        </div>
+
+        <div class="links-section">
+            <div class="link-box">
+                <h3>設計相關影片</h3>
+                <div style="display:flex;flex-direction:column;gap:10px;">
+                    <iframe src="https://www.youtube.com/embed/Hl0G-MrKc0I" allowfullscreen style="height:120px;"></iframe>
+                </div>
+                <a class="ext-link" href="https://www.youtube.com/watch?v=Hl0G-MrKc0I" target="_blank" rel="noopener noreferrer">觀看影片：設計是什麼</a>
+            </div>
+
+            <div class="link-box">
+                <h3>東海大學設計相關網站</h3>
+                <a class="ext-link" href="https://id.thu.edu.tw/index.php?lang=zh_tw" target="_blank" rel="noopener noreferrer">東海大學工業設計學系</a>
+                <a class="ext-link" href="https://facd.thu.edu.tw/introduce/" target="_blank" rel="noopener noreferrer">創意設計暨藝術學院｜系所導覽</a>
+                <a class="ext-link" href="https://facd.thu.edu.tw/about-facd/" target="_blank" rel="noopener noreferrer">創意設計暨藝術學院｜關於本院</a>
+                <a class="ext-link" href="https://www.thu.edu.tw/" target="_blank" rel="noopener noreferrer">東海大學校首頁</a>
+            </div>
+        </div>
+
+        <div class="work-section">
+            <h2 class="work-title">我的作品</h2>
+
+            <div class="work-buttons">
+                <a class="btn" href="work1.pdf" target="_blank">作品 1</a>
+                <a class="btn" href="work2.pdf" target="_blank">作品 2</a>
+                <a class="btn" href="work3.pdf" target="_blank">作品 3</a>
+            </div>
+        </div>
+
     </div>
 
-    <div class="pdf-list">
-        <h2>我的作品</h2>
-        <a href="path/to/your_pdf1.pdf" target="_blank">作品1 - PDF檔案</a>
-        <a href="path/to/your_pdf2.pdf" target="_blank">作品2 - PDF檔案</a>
-        <a href="path/to/your_pdf3.pdf" target="_blank">作品3 - PDF檔案</a>
-    </div>
-
-    <div class="upload">
-        <h2>上傳圖片</h2>
-        <form action="upload_image.php" method="POST" enctype="multipart/form-data">
-            <input type="file" name="fileToUpload" id="fileToUpload" accept="image/*">
-            <input type="submit" value="上傳圖片" name="submit">
-        </form>
-    </div>
 </body>
 </html>
